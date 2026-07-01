@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8faf8;
+  --foreground: #17201b;
+  --muted: #66736b;
+  --card: #ffffff;
+  --border: #dfe7e1;
+  --primary: #176b5b;
+  --primary-strong: #104b41;
+  --accent: #f0b43c;
+  --soft-blue: #e9f1ff;
+  --soft-green: #e8f6ef;
+  --soft-rose: #fff0ed;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(135deg, rgba(232, 246, 239, 0.9), rgba(248, 250, 248, 0.35) 42%),
+    var(--background);
+  color: var(--foreground);
+  font-family: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.focus-ring {
+  outline: none;
+}
+
+.focus-ring:focus-visible {
+  box-shadow: 0 0 0 3px rgba(23, 107, 91, 0.24);
+}
